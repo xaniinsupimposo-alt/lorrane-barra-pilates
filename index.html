@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Espaço Lorrane Barra — Pilates e Reabilitação no Marco, Belém</title>
+<meta name="description" content="Prévia não oficial. Espaço Lorrane Barra — Pilates e Reabilitação no Ed. Torre Vitta Office, Marco, Belém/PA. Mais de 7 anos ajudando pessoas a viver livres da dor.">
+<meta property="og:title" content="Espaço Lorrane Barra — Pilates e Reabilitação">
+<meta property="og:description" content="Pilates individualizado, fisioterapia especializada, ventosaterapia, auriculoterapia e liberação miofascial no Marco, Belém.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" href="assets/logo-lb.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --wine:#5E1727;
+    --wine-deep:#3E0E19;
+    --blush:#FAF5F3;
+    --blush-2:#F1E5E1;
+    --gold:#B68E55;
+    --ink:#2C181C;
+    --muted:#6A5358;
+    --line:#E6D6D2;
+    --white:#FFFFFF;
+    --serif:"Cormorant Garamond",Georgia,serif;
+    --sans:"Outfit",system-ui,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:var(--blush);color:var(--ink);font-family:var(--sans);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  .wrap{width:min(1160px,90vw);margin:0 auto}
+
+  header{position:sticky;top:0;z-index:40;background:rgba(250,245,243,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:78px;gap:16px}
+  .brand{display:flex;align-items:center;gap:12px}
+  .brand img{height:46px;width:auto;max-width:190px;object-fit:contain;filter:brightness(0.38) sepia(0.35) hue-rotate(-35deg) saturate(2.2)}
+  .nav-links{display:flex;gap:28px;font-size:14px;font-weight:400;color:var(--muted)}
+  .nav-links a:hover{color:var(--wine)}
+  .btn-wine{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--wine);color:#FAF5F3;padding:13px 24px;border-radius:999px;font-size:14px;font-weight:500;letter-spacing:.01em;transition:background .2s,transform .2s}
+  .btn-wine:hover{background:var(--wine-deep);transform:translateY(-1px)}
+
+  /* Hero */
+  .hero{padding:clamp(40px,6vw,78px) 0 clamp(56px,7vw,92px)}
+  .hero-grid{display:grid;grid-template-columns:1fr 1.02fr;gap:clamp(28px,5vw,60px);align-items:center}
+  .kicker{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.14em;color:var(--gold);display:block;margin-bottom:18px}
+  h1{font-family:var(--serif);font-size:clamp(40px,5.2vw,66px);line-height:1.03;font-weight:500;color:var(--wine);margin-bottom:20px}
+  h1 em{font-style:italic;color:var(--ink);font-weight:400}
+  .hero-lead{font-size:clamp(16px,1.35vw,18px);line-height:1.68;color:var(--muted);max-width:48ch;margin-bottom:30px;font-weight:300}
+  .hero-cta{display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin-bottom:36px}
+  .btn-lg{padding:16px 30px;font-size:15px;box-shadow:0 14px 30px rgba(94,23,39,.18)}
+  .hero-meta{font-size:13px;color:var(--muted)}
+  .hero-meta strong{display:block;color:var(--ink);font-weight:500;font-size:14.5px}
+  .stats{display:flex;gap:34px;padding-top:24px;border-top:1px solid var(--line);flex-wrap:wrap}
+  .stats b{display:block;font-family:var(--serif);font-size:32px;color:var(--wine);font-weight:600;line-height:1}
+  .stats span{font-size:12.5px;color:var(--muted);margin-top:4px;display:block}
+
+  .hero-mosaic{display:grid;grid-template-columns:1.12fr .88fr;gap:14px;align-items:stretch;height:460px}
+  .m-tall{border-radius:22px;overflow:hidden;position:relative;min-width:0;height:100%;box-shadow:0 24px 48px rgba(62,14,25,.14)}
+  .m-tall img{width:100%;height:116%;object-fit:cover;position:relative;top:-8%}
+  .m-stack{display:grid;grid-template-rows:1fr 1fr;gap:14px;min-width:0;height:100%}
+  .m-stack div{border-radius:22px;overflow:hidden;position:relative;min-width:0;height:100%}
+  .m-stack img{width:100%;height:100%;object-fit:cover}
+  .tag-real{position:absolute;bottom:10px;left:10px;background:rgba(62,14,25,.78);color:#FAF5F3;font-size:11px;padding:4px 10px;border-radius:999px;backdrop-filter:blur(4px)}
+
+  section.pad{padding:clamp(54px,7vw,92px) 0}
+  h2{font-family:var(--serif);font-size:clamp(30px,3.8vw,48px);line-height:1.1;color:var(--wine);font-weight:500;margin-bottom:14px}
+  .lead-sm{max-width:54ch;color:var(--muted);font-size:15.5px;line-height:1.65;font-weight:300;margin-bottom:36px}
+
+  /* Therapies */
+  .ther-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .ther{background:var(--white);border:1px solid var(--line);border-radius:22px;padding:28px;transition:transform .25s,border-color .25s}
+  .ther:hover{transform:translateY(-3px);border-color:var(--wine)}
+  .ther small{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:10px}
+  .ther h3{font-family:var(--serif);font-size:26px;color:var(--wine);margin-bottom:10px;font-weight:600}
+  .ther p{font-size:14px;line-height:1.65;color:var(--muted);font-weight:300}
+
+  /* Team */
+  .team-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .team-card{background:var(--white);border:1px solid var(--line);border-radius:24px;padding:30px}
+  .team-card small{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);font-weight:600;display:block;margin-bottom:6px}
+  .team-card h3{font-family:var(--serif);font-size:30px;color:var(--wine);margin-bottom:14px}
+  .team-card ul{list-style:none;display:grid;gap:8px;font-size:14.5px;color:var(--muted);line-height:1.55;font-weight:300}
+  .team-card li::before{content:"— ";color:var(--gold)}
+
+  /* Alonga Day + Quote */
+  .wine-band{background:var(--wine);color:#FAF5F3;border-radius:30px;padding:clamp(32px,5vw,60px);display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}
+  .wine-band .kicker{color:#E4C89A}
+  .wine-band h2{color:#FAF5F3}
+  .wine-band p{color:rgba(250,245,243,.84);font-size:15.5px;line-height:1.7;font-weight:300}
+  .quote-box{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:22px;padding:28px}
+  .quote-box blockquote{font-family:var(--serif);font-size:23px;line-height:1.45;font-style:italic;color:#FAF5F3;margin-bottom:14px}
+  .quote-box cite{font-style:normal;font-size:13px;color:#E4C89A;letter-spacing:.04em}
+
+  /* Location */
+  .loc-box{background:var(--white);border:1px solid var(--line);border-radius:26px;padding:clamp(28px,5vw,52px);display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center}
+  .loc-box p{color:var(--muted);font-size:15px;line-height:1.65;margin-bottom:14px}
+  .loc-img{border-radius:20px;overflow:hidden;aspect-ratio:16/10}
+  .loc-img img{width:100%;height:100%;object-fit:cover}
+
+  footer{padding:34px 0 92px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+  .foot-row{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:center}
+  .preview-note{font-size:11.5px;background:var(--blush-2);padding:6px 12px;border-radius:8px}
+
+  .sticky-wa{position:fixed;left:16px;right:16px;bottom:16px;z-index:50;display:none;transform:translateY(calc(100% + 36px));transition:transform .3s ease}
+  .sticky-wa.is-visible{transform:translateY(0)}
+  .sticky-wa a{display:flex;align-items:center;justify-content:center;background:var(--wine);color:#FAF5F3;padding:15px 20px;border-radius:999px;font-weight:500;font-size:15px;box-shadow:0 12px 28px rgba(62,14,25,.32)}
+
+  @media(max-width:920px){
+    .nav-links{display:none}
+    .hero-grid,.ther-grid,.team-grid,.wine-band,.loc-box{grid-template-columns:1fr}
+    .hero-mosaic{grid-template-columns:1fr 1fr}
+    .sticky-wa{display:block}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a href="#hero" class="brand">
+      <img src="assets/logo-lb.png" alt="Logo Espaço Lorrane Barra Pilates e Reabilitação">
+    </a>
+    <nav class="nav-links" aria-label="Navegação">
+      <a href="#metodos">Pilates &amp; Terapias</a>
+      <a href="#equipe">Fisioterapeutas</a>
+      <a href="#alongaday">Alonga Day</a>
+      <a href="#local">Localização</a>
+    </nav>
+    <a class="btn-wine" href="https://wa.me/5591981729105?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20hor%C3%A1rios%20no%20Espa%C3%A7o%20Lorrane%20Barra." target="_blank" rel="noopener">Consultar horários</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker" data-hero-anim>Marco · Belém/PA · Ed. Torre Vitta Office</span>
+        <h1 data-hero-anim>Transforme sua dor na coluna em <em>movimento e leveza</em>.</h1>
+        <p class="hero-lead" data-hero-anim>Há mais de 7 anos, o Espaço Lorrane Barra combina Pilates individualizado, fisioterapia especializada e terapias integrativas para devolver postura, autonomia e bem-estar real ao seu corpo.</p>
+        <div class="hero-cta" data-hero-anim>
+          <a class="btn-wine btn-lg" href="https://wa.me/5591981729105?text=Ol%C3%A1%20Lorrane%2C%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20de%20Pilates." target="_blank" rel="noopener">Agendar avaliação pelo WhatsApp</a>
+          <div class="hero-meta">
+            <span>Atendimento personalizado</span>
+            <strong>(91) 98172-9105 · (91) 3349-7803</strong>
+          </div>
+        </div>
+        <div class="stats" data-hero-anim>
+          <div><b>+7 anos</b><span>de atuação em Belém</span></div>
+          <div><b>+350</b><span>pessoas ajudadas a viver livres da dor</span></div>
+          <div><b>1 a 3×</b><span>por semana, no seu ritmo</span></div>
+        </div>
+      </div>
+
+      <div class="hero-mosaic" data-hero-anim>
+        <div class="m-tall">
+          <img src="assets/studio-4.jpg" alt="Ambiente interno do Espaço Lorrane Barra com logo na parede" data-parallax="-0.12">
+          <span class="tag-real">Foto oficial do estúdio</span>
+        </div>
+        <div class="m-stack">
+          <div><img src="assets/studio-1.jpg" alt="Aparelhos de Pilates do Espaço Lorrane Barra"></div>
+          <div><img src="assets/studio-2.jpg" alt="Sala de Pilates e reabilitação no Marco"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pad" id="metodos">
+    <div class="wrap">
+      <span class="kicker" data-reveal>Cuidado integrado</span>
+      <h2 data-reveal>Sessões acompanhadas por fisioterapeutas, de acordo com a sua necessidade.</h2>
+      <p class="lead-sm" data-reveal>Cada aluno é avaliado individualmente para fortalecer a coluna com baixo impacto, prevenir lesões e aliviar tensões musculares acumuladas.</p>
+      <div class="ther-grid">
+        <article class="ther" data-reveal>
+          <small>Movimento &amp; postura</small>
+          <h3>Pilates</h3>
+          <p>Exercícios de baixo impacto em solo, bola e aparelhos para fortalecer corpo e coluna, ganhar flexibilidade, postura e concentração, de 1 a 3 vezes por semana.</p>
+        </article>
+        <article class="ther" data-reveal>
+          <small>Reabilitação</small>
+          <h3>Fisioterapia Especializada</h3>
+          <p>Reabilitação focada na coluna e em lesões osteomusculares, aliviando dores e devolvendo segurança aos seus movimentos do dia a dia.</p>
+        </article>
+        <article class="ther" data-reveal>
+          <small>Alívio de tensão</small>
+          <h3>Liberação Miofascial</h3>
+          <p>Técnica manual direcionada para soltar tensões musculares profundas, reduzir dores nas costas e promover relaxamento real.</p>
+        </article>
+        <article class="ther" data-reveal>
+          <small>Recuperação</small>
+          <h3>Ventosaterapia</h3>
+          <p>Estimula a circulação sanguínea local, ajuda a sair de crises de dor e relaxa a musculatura sobrecarregada.</p>
+        </article>
+        <article class="ther" data-reveal>
+          <small>Equilíbrio</small>
+          <h3>Auriculoterapia</h3>
+          <p>Estímulo em pontos específicos da orelha como complemento natural para aliviar dores, reduzir estresse, ansiedade e tensões.</p>
+        </article>
+        <article class="ther" data-reveal>
+          <small>Comunidade</small>
+          <h3>Alonga Day no Parque</h3>
+          <p>Evento próprio, 100% gratuito e aberto ao público no primeiro sábado de cada mês, pertinho da natureza, para cuidar do corpo e aliviar tensões.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="pad" id="equipe">
+    <div class="wrap">
+      <span class="kicker" data-reveal>Quem cuida de você</span>
+      <h2 data-reveal>Fisioterapeutas qualificadas em cada sessão.</h2>
+      <div class="team-grid" style="margin-top:28px">
+        <article class="team-card" data-reveal>
+          <small>Fisioterapeuta &amp; Proprietária</small>
+          <h3>Lorrane Barra</h3>
+          <ul>
+            <li>Bacharel em Fisioterapia pela Escola Superior da Amazônia (ESAMAZ)</li>
+            <li>Pós-graduada em Fisioterapia Traumato-ortopédica pela UNAMA</li>
+            <li>Formação completa em Pilates (Solo, Bola e Aparelhos) pela PHYSIO PILATES by Polestar</li>
+          </ul>
+        </article>
+        <article class="team-card" data-reveal>
+          <small>Fisioterapeuta</small>
+          <h3>Julyana Banhos</h3>
+          <ul>
+            <li>Bacharel em Fisioterapia pela Universidade da Amazônia (UNAMA)</li>
+            <li>Pós-graduada em Fisioterapia Hospitalar e em Terapia Intensiva pela FINAMA</li>
+            <li>Formação completa em Pilates (Solo, Bola, Aéreo e Aparelhos) pelo Instituto La Vitta</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="pad" id="alongaday">
+    <div class="wrap">
+      <div class="wine-band" data-reveal>
+        <div>
+          <span class="kicker">Movimento ao ar livre · 1º sábado do mês</span>
+          <h2>Alonga Day no Parque</h2>
+          <p>Fomos o primeiro estúdio de Pilates em Belém a criar um encontro mensal, 100% gratuito e aberto ao público, ao ar livre. No primeiro sábado de cada mês abrimos vagas limitadas para uma manhã de alongamento, respiração e saúde perto da natureza.</p>
+        </div>
+        <div class="quote-box">
+          <blockquote>“Profissional dedicada, competente, responsável com quem se pode contar a qualquer momento que apresentemos nossas dores físicas, porém, sempre atenta ao emocional de seus alunos. Obrigada Lorrane! Para mim vc é 10.”</blockquote>
+          <cite>Márcia Gomes, 64 anos — Depoimento publicado no site oficial</cite>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pad" id="local">
+    <div class="wrap">
+      <div class="loc-box" data-reveal>
+        <div>
+          <span class="kicker">Onde estamos</span>
+          <h2>Venha conhecer o Espaço Lorrane Barra no Marco.</h2>
+          <p><strong>Ed. Torre Vitta Office</strong> — Av. Rômulo Maiorana, 700, sala 1907 — Marco, Belém/PA.</p>
+          <p>WhatsApp: <strong>(91) 98172-9105</strong> · Fixo: (91) 3349-7803 · Instagram: @lbpilates</p>
+          <a class="btn-wine btn-lg" style="margin-top:10px" href="https://wa.me/5591981729105?text=Ol%C3%A1%2C%20quero%20consultar%20hor%C3%A1rios%20de%20Pilates%20no%20Espa%C3%A7o%20Lorrane%20Barra." target="_blank" rel="noopener">Verificar disponibilidade no WhatsApp</a>
+        </div>
+        <div class="loc-img">
+          <img src="assets/studio-hero.jpg" alt="Espaço Lorrane Barra no Ed. Torre Vitta Office">
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot-row">
+    <span>Espaço Lorrane Barra — Pilates e Reabilitação · Av. Rômulo Maiorana, 700, sala 1907 — Marco, Belém/PA</span>
+    <span class="preview-note">Prévia não oficial · Layout demonstrativo com identidade e fotos oficiais</span>
+  </div>
+</footer>
+
+<div class="sticky-wa" id="stickyWa" aria-hidden="true">
+  <a href="https://wa.me/5591981729105?text=Ol%C3%A1%2C%20gostaria%20de%20consultar%20hor%C3%A1rios%20no%20Espa%C3%A7o%20Lorrane%20Barra." target="_blank" rel="noopener">Consultar horários · (91) 98172-9105</a>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script>
+(function(){
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const sticky = document.getElementById('stickyWa');
+  const hero = document.getElementById('hero');
+  if (sticky && hero && 'IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      const show = !entries[0].isIntersecting;
+      sticky.classList.toggle('is-visible', show);
+      sticky.setAttribute('aria-hidden', show ? 'false' : 'true');
+    }, { threshold: 0.08 });
+    io.observe(hero);
+  }
+  if (reduced || typeof gsap === 'undefined') return;
+  gsap.registerPlugin(ScrollTrigger);
+  if (typeof Lenis !== 'undefined') {
+    const lenis = new Lenis({ duration: 1.05, smoothWheel: true });
+    lenis.on('scroll', ScrollTrigger.update);
+    gsap.ticker.add((t) => lenis.raf(t * 1000));
+    gsap.ticker.lagSmoothing(0);
+  }
+  gsap.from('[data-hero-anim]', {
+    y: 26, opacity: 0, duration: 0.85, stagger: 0.1, ease: 'power3.out', clearProps: 'transform,opacity'
+  });
+  document.querySelectorAll('[data-reveal]').forEach((el) => {
+    gsap.from(el, {
+      y: 30, opacity: 0, duration: 0.78, ease: 'power3.out', clearProps: 'transform,opacity',
+      scrollTrigger: { trigger: el, start: 'top 86%', once: true }
+    });
+  });
+  document.querySelectorAll('[data-parallax]').forEach((el) => {
+    const spd = parseFloat(el.getAttribute('data-parallax') || '0.18');
+    gsap.to(el, {
+      yPercent: spd * 100, ease: 'none',
+      scrollTrigger: { trigger: el.closest('section') || el, start: 'top bottom', end: 'bottom top', scrub: true }
+    });
+  });
+})();
+</script>
+</body>
+</html>
